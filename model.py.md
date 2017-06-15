@@ -1,5 +1,3 @@
-model.py
-====
 class Model gets two variable when initialized, playerid, and seed.  
 seed used as seed of TiRandomizer. playerid is not used, and will be removed.
 ## piecedict, speedvar, speedtuples, vartuples.
