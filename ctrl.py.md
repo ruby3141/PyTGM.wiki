@@ -1,5 +1,3 @@
-ctrl.py
-====
 This module takes player input, and send how many frame input is pressed to model.py  
 ## Main structure
 Keybinding information is on ctrl.keydict as key, and its value is list of info for processing input.
